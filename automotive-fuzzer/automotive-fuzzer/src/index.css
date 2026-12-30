@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme {
+  --color-background: #060a0d;
+  --color-foreground: #d7e5dc;
+  --color-card: #0d151a;
+  --color-primary: #00ff41;
+  --color-muted-foreground: #7d9187;
+  --color-warning: #ffb020;
+  --color-destructive: #ff4d5e;
+}
+html, body, #root { height: 100%; margin: 0; }
+body { font-family: ui-monospace, Consolas, monospace; background: var(--color-background); }
